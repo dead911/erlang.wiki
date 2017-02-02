@@ -17,5 +17,5 @@ So we introduce one new replica mechanism for our system.
 
 ![delta_replica](https://github.com/dead911/erlang/blob/master/delta_replica/delta_replica.png)
 
-After this change, the CPU of whole system drop from 68.8% to 65.6%. CPU cycles drops from 263K to 258K.
+After this change, the CPU of whole system drop from 68.8% to 65.6%. 30 seconds' CPU cycles drops from 263K to 258K.
 ![whole_replica](https://github.com/dead911/erlang/blob/master/delta_replica/cpu_result.png)
